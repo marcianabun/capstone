@@ -1,6 +1,6 @@
 # Listado de Tareas
 
-Lista priorizada de todo el trabajo del proyecto ShelfVision AI. La fuente viva es [PROGRESS.md](../../../../PROGRESS.md) (sección "Pendientes (priorizados)", ítems con número fijo **#N**, dueño y estado); esta tabla es una copia de su estado al **2026-11-30** (110 ítems: 98 hechos, 3 en curso y 9 descartados) para que se pueda leer sin abrir el archivo. Cada ítem se toma agregando `(dueño: nombre)`, se trabaja en una rama (`feat/`, `fix/`, `docs/`...) y se cierra con un Pull Request (ver [Criterios de Terminado](Criterios%20de%20Terminado.md)).
+Lista priorizada de todo el trabajo del proyecto ShelfVision AI. La fuente viva es [PROGRESS.md](../../../../PROGRESS.md) (sección "Pendientes (priorizados)", ítems con número fijo **#N**, dueño y estado); esta tabla es una copia de su estado al **2026-11-30** (111 ítems: 99 hechos, 3 en curso y 9 descartados) para que se pueda leer sin abrir el archivo. Cada ítem se toma agregando `(dueño: nombre)`, se trabaja en una rama (`feat/`, `fix/`, `docs/`...) y se cierra con un Pull Request (ver [Criterios de Terminado](Criterios%20de%20Terminado.md)).
 
 Prioridad: el orden de "Pendientes" en `PROGRESS.md` (primero lo que bloquea un hito del profesor o de Walmart). Los requisitos de origen están en [Lista de Requerimientos.xlsx](../Diseño/Lista%20de%20Requerimientos.xlsx) y [Lista de C. U..xlsx](../Diseño/Lista%20de%20C.%20U..xlsx).
 
@@ -116,3 +116,4 @@ Prioridad: el orden de "Pendientes" en `PROGRESS.md` (primero lo que bloquea un 
 | #108 | Hecho | Mariana | Diagramas para la presentación (ensayo del 2026-11-23): un **dibujo de la arquitectura** del sistema (sus componentes: cámaras o fotos, pipe… |
 | #109 | Hecho | Mariana | Logos en la lámina 8 (Stack tecnológico), para que todos identifiquen cada tecnología: Python, OpenCV, NumPy, YOLO26 (Ultralytics), PyTorch,… |
 | #110 | Hecho | Francisco | Documentar qué algoritmo y qué configuración se usaron para entrenar el detector, para responder a la comisión (pedido del 2026-11-23). Lo q… |
+| #111 | Hecho | Mariana | Quitar de la presentación la lámina «3. Demo: flujo completo», porque el diagrama «Flujo de una foto» (#108) ya muestra ese recorrido (pedid… |
