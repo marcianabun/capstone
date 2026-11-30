@@ -1257,7 +1257,7 @@ semana 8, y los demás hasta el #39, al del 2026-10-16.
       corren en uno (Francisco 7 a 12, Mariana 4 a 6 y 13 a 15, Nicko 1 a 3,
       16 y 17). Revisada exportándola a PDF desde PowerPoint; la copia del
       Drive (FINAL FASE 2) quedó igual a la del repositorio.
-- [ ] **#108** Diagramas para la presentación (ensayo del 2026-11-23): un
+- [x] **#108** (dueño: Mariana) Diagramas para la presentación (ensayo del 2026-11-23): un
       **dibujo de la arquitectura** del sistema (sus componentes: cámaras o
       fotos, pipeline de visión, app web, base de datos y usuarios) y un
       **diagrama de flujo** de lo que pasa con una foto (el flujo escrito
@@ -1265,6 +1265,19 @@ semana 8, y los demás hasta el #39, al del 2026-10-16.
       presentación con el mismo diseño sobrio. Punto de partida: los
       diagramas de componentes, de secuencia y de arquitectura de
       `Fase 2/Evidencias Proyecto/Evidencias de documentación/Diseño/`.
+      **Hecho (2026-11-30)**: la lámina 7 pasa a «Arquitectura del
+      sistema», un dibujo con las fotos y la evaluación por lotes (CU07), el
+      servidor Docker con la app web, el pipeline de visión en sus tres
+      etapas, la base de datos y las fotos anotadas, y los tres perfiles y
+      los reportes; y una lámina nueva, la 8, «Flujo de una foto», con las
+      decisiones del código (cámara defectuosa, sin productos o góndola
+      tapada, umbral de 30 %, alerta que se abre o se cierra). Los dos con
+      la paleta y la letra de la presentación y con notas del orador. La
+      presentación queda en 18 láminas (Nicko 1 a 3, 17 y 18; Mariana 4 a 6
+      y 14 a 16; Francisco 7 a 13). La lámina 7 ya no dice que siempre se
+      corrige el lente (lo que observaba el #106). Revisada exportándola a
+      PDF desde PowerPoint; la copia del Drive quedó igual a la del
+      repositorio.
 - [x] **#109** (dueño: Mariana) Logos en la lámina 8 (Stack tecnológico), para que todos
       identifiquen cada tecnología: Python, OpenCV, NumPy, YOLO26
       (Ultralytics), PyTorch, Django, SQLite, openpyxl, fpdf2, pytest,
