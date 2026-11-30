@@ -1278,6 +1278,12 @@ semana 8, y los demás hasta el #39, al del 2026-10-16.
       corrige el lente (lo que observaba el #106). Revisada exportándola a
       PDF desde PowerPoint; la copia del Drive quedó igual a la del
       repositorio.
+- [x] **#111** (dueño: Mariana) Quitar de la presentación la lámina «3.
+      Demo: flujo completo», porque el diagrama «Flujo de una foto» (#108)
+      ya muestra ese recorrido (pedido de Mariana, 2026-11-30). **Hecho
+      (2026-11-30)**: la presentación queda en 17 láminas (Nicko 1 a 3, 16
+      y 17; Mariana 4 a 8, 14 y 15; Francisco 9 a 13). Revisada abriéndola
+      en PowerPoint; la copia del Drive quedó igual a la del repositorio.
 - [x] **#109** (dueño: Mariana) Logos en la lámina 8 (Stack tecnológico), para que todos
       identifiquen cada tecnología: Python, OpenCV, NumPy, YOLO26
       (Ultralytics), PyTorch, Django, SQLite, openpyxl, fpdf2, pytest,
