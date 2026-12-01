@@ -1284,6 +1284,21 @@ semana 8, y los demás hasta el #39, al del 2026-10-16.
       (2026-11-30)**: la presentación queda en 17 láminas (Nicko 1 a 3, 16
       y 17; Mariana 4 a 8, 14 y 15; Francisco 9 a 13). Revisada abriéndola
       en PowerPoint; la copia del Drive quedó igual a la del repositorio.
+- [x] **#112** (dueño: Mariana) Cambios a la presentación pedidos en el
+      ensayo del 2026-11-30: el diagrama de arquitectura con menos texto
+      (solo títulos e íconos), letra más grande en el diagrama de flujo, y
+      sacar las láminas de demo y dejar una lista para el video de
+      demostración de Nicko. **Hecho (2026-12-01)**: lámina 7 con títulos e
+      íconos; lámina 8 con letra de 31 px (frases más cortas: «Corregir
+      imagen», «¿Foto válida?», «Abrir alerta»...); las dos demos se
+      reemplazan por una sola, la 14, «3. Video Demo», con el video que
+      Nicko insertó en el Drive la noche del 2026-11-30 (un recuadro que
+      abre el video de Google Drive al hacer clic). La presentación queda
+      en 16 láminas: Nicko 1 a 3, 14, 15 y 16; Mariana 4 a 8; Francisco 9 a
+      13. Revisada exportándola a PDF desde PowerPoint; la copia del Drive
+      quedó igual a la del repositorio. Nota: la versión del Drive de Nicko
+      se había reemplazado por error y se recuperó del historial de
+      versiones antes de combinarla.
 - [x] **#109** (dueño: Mariana) Logos en la lámina 8 (Stack tecnológico), para que todos
       identifiquen cada tecnología: Python, OpenCV, NumPy, YOLO26
       (Ultralytics), PyTorch, Django, SQLite, openpyxl, fpdf2, pytest,

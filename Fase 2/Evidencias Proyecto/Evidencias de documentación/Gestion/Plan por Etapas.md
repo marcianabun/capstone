@@ -72,3 +72,4 @@ Objetivo: GitHub al día para la revisión de Walmart (2026-11-16), entrega del 
 | #109 | Logos en la lámina del stack tecnológico | Mariana | Hecho |
 | #110 | Algoritmo y configuración de entrenamiento del detector documentados | Francisco | Hecho (2026-11-25) |
 | #111 | Quitar la lámina «Demo: flujo completo» (la reemplaza el diagrama de flujo) | Mariana | Hecho |
+| #112 | Cambios del ensayo del 2026-11-30: arquitectura simple, flujo legible y lámina para el video | Mariana | Hecho (con el video de Nicko) |
